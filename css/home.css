@@ -1,0 +1,72 @@
+/* ARC #6014 - the Main page, 1:1 from the design.  */
+.wrap { max-width: 828px; margin: 0 auto; padding: 0 16px; position: relative; }
+/* nav */
+.nav { display: flex; height: 83px; width: 100%; background: #0B0B0C; align-items: center; }
+.nav .wrap { display: flex; align-items: center; width: 100%; }
+.nav img { height: 61px; width: auto; }
+.nav .mark { font-family: 'Poppins', 'Lucida Sans', sans-serif; font-weight: 700; font-size: 27px; color: #FFFFFF; margin-left: 14px; letter-spacing: -0.01em; }
+.nav .links { display: flex; margin-left: auto; }
+.navlink { padding: 13px 13px; font-weight: 800; font-size: 14px; color: #FFFFFF; cursor: pointer; }
+.navlink.on { color: #E28AB4; }
+/* type */
+.h1 { font-family: 'Poppins', 'Lucida Sans', sans-serif; font-weight: 700; font-size: 24px; line-height: 1.08; letter-spacing: 0.005em; }
+.h2 { font-family: 'Poppins', 'Lucida Sans', sans-serif; font-weight: 700; font-size: 18px; line-height: 1.15; }
+.h3 { font-family: 'Poppins', 'Lucida Sans', sans-serif; font-weight: 800; font-size: 16px; line-height: 1.25; }
+.body-p { font-size: 13px; line-height: 1.6; }
+.muted { opacity: 0.7; }
+.eyebrow { width: 21px; height: 14px; margin-bottom: 5.7px; background: #E28AB4; -webkit-mask: url(../images/dragon_white.png) no-repeat left center / contain; mask: url(../images/dragon_white.png) no-repeat left center / contain; }
+/* buttons */
+.btn { display: inline-block; background: #F8DBEA; color: #0B0B0C; padding: 4.9px 11px; font-size: 13px; font-weight: 700; cursor: pointer; }
+.btn-dark { display: inline-block; background: #0B0B0C; color: #FFFFFF; padding: 4.9px 11px; font-size: 13px; font-weight: 700; cursor: pointer; }
+.btn-line { display: inline-block; border: 2px solid #FFFFFF; color: #FFFFFF; padding: 4px 9px; font-size: 13px; font-weight: 700; cursor: pointer; }
+/* bands — full-bleed section strips */
+.band { width: 100%; padding: 36px 0; position: relative; overflow: hidden; }
+.band.light { background: #FFFFFF; color: #0B0B0C; }
+.band.off { background: #F4F4F5; color: #0B0B0C; }
+.band.dark { background: #0B0B0C; color: #FFFFFF; }
+.band.pink { background: #F8DBEA; color: #0B0B0C; }
+.band.dark .btn-dark { background: #FFFFFF; color: #0B0B0C; }
+/* dragon watermark */
+.wm { position: absolute; pointer-events: none; z-index: 0; }
+.wm img { display: block; width: 100%; height: auto; }
+.band .wrap { z-index: 1; }
+.band.light .wm img, .band.off .wm img { filter: brightness(0); opacity: 0.07; }
+.band.dark .wm img { opacity: 0.13; }
+.band.pink .wm img { filter: brightness(0); opacity: 0.08; }
+/* footer — on every page */
+.footer { background: #0B0B0C; color: #FFFFFF; padding: 36px 36px 40px; position: relative; overflow: hidden; }
+.footer-row { max-width: 1062px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; position: relative; z-index: 1; }
+.footer-links { display: flex; gap: 18px; align-items: center; font-size: 13px; font-weight: 700; }
+.footer-social { display: flex; gap: 16px; align-items: center; }
+.footer-social span { display: flex; width: 29px; height: 29px; align-items: center; justify-content: center; }
+.footer .wm { right: -54px; bottom: -108px; width: 378px; }
+.footer .wm img { opacity: 0.14; }
+.rule { height: 1px; background: rgba(0,0,0,0.14); }
+.band.dark .rule { background: rgba(255,255,255,0.18); }
+.hero { position: relative; width: 100%; height: 612px; overflow: hidden; }
+.hero-img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.hero-scrim { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0,0,0,0.80) 0%, rgba(0,0,0,0.62) 38%, rgba(0,0,0,0.16) 68%, rgba(0,0,0,0) 100%), linear-gradient(180deg, rgba(0,0,0,0) 60%, rgba(11,11,12,0.95) 100%); }
+.hero-copy { position: absolute; top: 0; bottom: 0; left: 0; right: 0; max-width: 1062px; margin: 0 auto; padding: 0 36px; display: flex; flex-direction: column; justify-content: center; }
+.hero-tagline { color: #fff; font-family: 'Poppins', 'Lucida Sans', sans-serif; font-weight: 700; font-size: 59px; line-height: 1.06; letter-spacing: -0.015em; max-width: 558px; }
+.hero-sub { color: #fff; font-size: 16px; line-height: 1.55; margin-top: 20px; max-width: 468px; }
+.hero .wm { right: -126px; bottom: -72px; width: 648px; }
+.hero .wm img { opacity: 0.20; }
+.hero .eyebrow { width: 43px; height: 29px; margin-bottom: 13px; background: #E28AB4; -webkit-mask: url(../images/dragon_white.png) no-repeat left center / contain; mask: url(../images/dragon_white.png) no-repeat left center / contain; }
+.sponsor-band { display: flex; align-items: center; gap: 20px; }
+.sponsor-band .label { font-family: 'Poppins', 'Lucida Sans', sans-serif; font-size: 32px; line-height: 1; white-space: nowrap; }
+.sponsor-band .divider { width: 3px; align-self: stretch; background: #F8DBEA; }
+.sponsor-grid { flex: 1; display: grid; grid-template-columns: repeat(5, minmax(0,1fr)); gap: 4px; }
+.sponsor-grid .cell { display: flex; align-items: center; justify-content: center; padding: 8.8px 6.5px; background: #FFFFFF; }
+.sponsor-grid img { max-height: 31px; max-width: 100%; object-fit: contain; }
+.mission-cards { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 8.8px; }
+.mcard { background: #FFFFFF; border: 3px solid #0B0B0C; padding: 3.6px; }
+.mcard img { width: 100%; height: 176px; object-fit: cover; display: block; }
+.mcard span { display: block; font-family: 'Poppins', 'Lucida Sans', sans-serif; margin-top: 3.6px; padding: 4.4px 5.7px; background: #0B0B0C; color: #FFFFFF; font-weight: 800; font-size: 15px; }
+.band.pink .wm.mission { left: -155px; top: -28px; width: 632px; }
+.navlink, .nav .mark { white-space: nowrap; }
+.nav .wrap { max-width: 1180px; }
+.wrap.wide { max-width: 1100px; }
+.logo-gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,142px),1fr)); gap:12px; width:100%; }
+.logo-tile { display:grid; place-items:center; padding:12px; height:96px; box-sizing:border-box; background:#fff; border:1px solid #f1dce5; border-radius:8px; }
+.logo-tile img { display:block; max-width:100%; max-height:72px; object-fit:contain; }
+.logo-tile.logo-dark { background:#24252a; border-color:#24252a; }

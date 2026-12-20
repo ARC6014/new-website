@@ -1,0 +1,5 @@
+/* ARC #6014 - styles shared by all pages, 1:1 from the design.  */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; background: #FFFFFF; color: #0B0B0C; overflow-x: hidden; }
+a { color: inherit; text-decoration: none; }
+h1,h2,h3,h4,p { margin: 0; }

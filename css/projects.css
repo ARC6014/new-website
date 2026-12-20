@@ -1,0 +1,75 @@
+/* ARC #6014 - the Projects page, 1:1 from the design.  */
+.wrap { max-width: 828px; margin: 0 auto; padding: 0 16px; position: relative; }
+/* nav */
+.nav { display: flex; height: 83px; width: 100%; background: #0B0B0C; align-items: center; }
+.nav .wrap { display: flex; align-items: center; width: 100%; }
+.nav img { height: 61px; width: auto; }
+.nav .mark { font-family: 'Poppins', 'Lucida Sans', sans-serif; font-weight: 700; font-size: 27px; color: #FFFFFF; margin-left: 14px; letter-spacing: -0.01em; }
+.nav .links { display: flex; margin-left: auto; }
+.navlink { padding: 13px 13px; font-weight: 800; font-size: 14px; color: #FFFFFF; cursor: pointer; }
+.navlink.on { color: #E28AB4; }
+/* type */
+.h1 { font-family: 'Poppins', 'Lucida Sans', sans-serif; font-weight: 700; font-size: 24px; line-height: 1.08; letter-spacing: 0.005em; }
+.h2 { font-family: 'Poppins', 'Lucida Sans', sans-serif; font-weight: 700; font-size: 18px; line-height: 1.15; }
+.h3 { font-family: 'Poppins', 'Lucida Sans', sans-serif; font-weight: 800; font-size: 16px; line-height: 1.25; }
+.body-p { font-size: 13px; line-height: 1.6; }
+.muted { opacity: 0.7; }
+.eyebrow { width: 21px; height: 14px; margin-bottom: 5.7px; background: #E28AB4; -webkit-mask: url(../images/dragon_white.png) no-repeat left center / contain; mask: url(../images/dragon_white.png) no-repeat left center / contain; }
+/* buttons */
+.btn { display: inline-block; background: #F8DBEA; color: #0B0B0C; padding: 4.9px 11px; font-size: 13px; font-weight: 700; cursor: pointer; }
+.btn-dark { display: inline-block; background: #0B0B0C; color: #FFFFFF; padding: 4.9px 11px; font-size: 13px; font-weight: 700; cursor: pointer; }
+.btn-line { display: inline-block; border: 2px solid #FFFFFF; color: #FFFFFF; padding: 4px 9px; font-size: 13px; font-weight: 700; cursor: pointer; }
+/* bands — full-bleed section strips */
+.band { width: 100%; padding: 36px 0; position: relative; overflow: hidden; }
+.band.light { background: #FFFFFF; color: #0B0B0C; }
+.band.off { background: #F4F4F5; color: #0B0B0C; }
+.band.dark { background: #0B0B0C; color: #FFFFFF; }
+.band.pink { background: #F8DBEA; color: #0B0B0C; }
+.band.dark .btn-dark { background: #F8DBEA; color: #0B0B0C; }
+/* dragon watermark */
+.wm { position: absolute; pointer-events: none; z-index: 0; }
+.wm img { display: block; width: 100%; height: auto; }
+.band .wrap { z-index: 1; }
+.band.light .wm img, .band.off .wm img { filter: brightness(0); opacity: 0.07; }
+.band.dark .wm img { opacity: 0.13; }
+.band.pink .wm img { filter: brightness(0); opacity: 0.08; }
+/* footer — on every page */
+.footer { background: #0B0B0C; color: #FFFFFF; padding: 36px 36px 40px; position: relative; overflow: hidden; }
+.footer-row { max-width: 1062px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; position: relative; z-index: 1; }
+.footer-links { display: flex; gap: 18px; align-items: center; font-size: 13px; font-weight: 700; }
+.footer-social { display: flex; gap: 16px; align-items: center; }
+.footer-social span { display: flex; width: 29px; height: 29px; align-items: center; justify-content: center; }
+.footer .wm { right: -54px; bottom: -108px; width: 378px; }
+.footer .wm img { opacity: 0.14; }
+.rule { height: 1px; background: rgba(0,0,0,0.14); }
+.band.dark .rule { background: rgba(255,255,255,0.18); }
+/* web apps — four equal product cards */
+.apps { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 12px; margin-top: 18px; }
+.app { background: #FFFFFF; color: #0B0B0C; display: flex; flex-direction: column; }
+.app .art { height: 225px; background: #F8DBEA; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.app .art img { max-width: 78%; max-height: 82%; width: auto; height: auto; object-fit: contain; display: block; filter: drop-shadow(0 12px 22px rgba(0,0,0,0.16)); }
+.app .art.circle img { max-height: 88%; }
+.app .body { padding: 12px 13px 13px; text-align: left; display: flex; flex-direction: column; flex: 1; }
+.app .body .h2 { font-size: 19px; }
+.app .body p { margin-top: 4px; font-size: 13px; line-height: 1.55; }
+.app .btns { display: flex; gap: 4px; margin-top: auto; padding-top: 8.1px; flex-wrap: wrap; }
+.app .btns .btn-dark { padding: 4.4px 8.1px; font-size: 13px; }
+.amm { display: flex; gap: 20px; align-items: stretch; }
+.amm-txt { flex: 1; text-align: left; display: flex; flex-direction: column; justify-content: center; }
+.frame { position: relative; }
+.frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.frame-arrow { position: absolute; top: 50%; transform: translateY(-50%); width: 30px; height: 30px; background: #0B0B0C; color: #fff; display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 700; }
+.amm-frame { flex: 0 0 323px; min-height: 211px; }
+.dots { display: flex; gap: 3.6px; margin-top: 4.9px; }
+.dot { width: 15px; height: 3.1px; background: rgba(0,0,0,0.2); }
+.dot.on { background: #E28AB4; }
+.game { display: flex; align-items: center; gap: 25px; padding: 18px 0; }
+.game .txt { flex: 0 1 266px; text-align: left; }
+.game .pic { flex: 0 0 365px; height: 253px; }
+.game .pic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.books-row { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 8.8px; }
+.books-row img { width: 100%; display: block; }
+.card3 { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 16px; text-align: left; }
+.navlink, .nav .mark { white-space: nowrap; }
+.nav .wrap { max-width: 1180px; }
+.wrap.wide { max-width: 1100px; }

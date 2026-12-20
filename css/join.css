@@ -1,0 +1,60 @@
+/* ARC #6014 - the JoinUs page, 1:1 from the design.  */
+.wrap { max-width: 952px; margin: 0 auto; padding: 0 18px; position: relative; }
+/* nav */
+.nav { display: flex; height: 83px; width: 100%; background: #0B0B0C; align-items: center; }
+.nav .wrap { display: flex; align-items: center; width: 100%; }
+.nav img { height: 61px; width: auto; }
+.nav .mark { font-family: 'Poppins', 'Lucida Sans', sans-serif; font-weight: 700; font-size: 27px; color: #FFFFFF; margin-left: 14px; letter-spacing: -0.01em; }
+.nav .links { display: flex; margin-left: auto; }
+.navlink { padding: 13px 13px; font-weight: 800; font-size: 14px; color: #FFFFFF; cursor: pointer; }
+.navlink.on { color: #E28AB4; }
+/* type */
+.h1 { font-family: 'Poppins', 'Lucida Sans', sans-serif; font-weight: 700; font-size: 28px; line-height: 1.08; letter-spacing: 0.005em; }
+.h2 { font-family: 'Poppins', 'Lucida Sans', sans-serif; font-weight: 700; font-size: 21px; line-height: 1.15; }
+.h3 { font-family: 'Poppins', 'Lucida Sans', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.25; }
+.body-p { font-size: 15px; line-height: 1.6; }
+.muted { opacity: 0.7; }
+.eyebrow { width: 24px; height: 16px; margin-bottom: 6.6px; background: #E28AB4; -webkit-mask: url(../images/dragon_white.png) no-repeat left center / contain; mask: url(../images/dragon_white.png) no-repeat left center / contain; }
+/* buttons */
+.btn { display: inline-block; background: #F8DBEA; color: #0B0B0C; padding: 5.6px 13px; font-size: 15px; font-weight: 700; cursor: pointer; border: none; font-family: inherit; }
+.btn-dark { display: inline-block; background: #0B0B0C; color: #FFFFFF; padding: 5.6px 13px; font-size: 15px; font-weight: 700; cursor: pointer; }
+.btn-line { display: inline-block; border: 2px solid #FFFFFF; color: #FFFFFF; padding: 4.6px 10px; font-size: 15px; font-weight: 700; cursor: pointer; }
+/* bands — full-bleed section strips */
+.band { width: 100%; padding: 41px 0; position: relative; overflow: hidden; }
+.band.light { background: #FFFFFF; color: #0B0B0C; }
+.band.off { background: #F4F4F5; color: #0B0B0C; }
+.band.dark { background: #0B0B0C; color: #FFFFFF; }
+.band.pink { background: #F8DBEA; color: #0B0B0C; }
+.band.dark .btn-dark { background: #FFFFFF; color: #0B0B0C; }
+/* dragon watermark */
+.wm { position: absolute; pointer-events: none; z-index: 0; }
+.wm img { display: block; width: 100%; height: auto; }
+.band .wrap { z-index: 1; }
+.band.light .wm img, .band.off .wm img { filter: brightness(0); opacity: 0.07; }
+.band.dark .wm img { opacity: 0.13; }
+.band.pink .wm img { filter: brightness(0); opacity: 0.08; }
+/* footer — on every page */
+.footer { background: #0B0B0C; color: #FFFFFF; padding: 36px 36px 40px; position: relative; overflow: hidden; }
+.footer-row { max-width: 1062px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px; position: relative; z-index: 1; }
+.footer-links { display: flex; gap: 18px; align-items: center; font-size: 13px; font-weight: 700; }
+.footer-social { display: flex; gap: 16px; align-items: center; }
+.footer-social span { display: flex; width: 29px; height: 29px; align-items: center; justify-content: center; }
+.footer .wm { right: -54px; bottom: -108px; width: 378px; }
+.footer .wm img { opacity: 0.14; }
+.rule { height: 1px; background: rgba(0,0,0,0.14); }
+.band.dark .rule { background: rgba(255,255,255,0.18); }
+/* join us page */
+.expect-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 15px 26px; margin-top: 15px; }
+.expect-grid .body-p { margin-top: 3.6px; }
+.sub-grid { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 13px; margin-top: 15px; }
+.sub-card { border: 2px solid #E28AB4; padding: 16px 16px; }
+.sub-card .body-p { margin-top: 3.6px; opacity: 0.9; }
+.join-emails .row { margin-bottom: 9.3px; }
+.join-emails .row:last-child { margin-bottom: 0; }
+.photo-frame { position: relative; width: calc(100% - 15px); margin-bottom: 15px; }
+.photo-frame img { position: relative; z-index: 1; display: block; width: 100%; height: 266px; object-fit: cover; border: 3px solid #0B0B0C; }
+.photo-frame-back { position: absolute; left: 15px; top: 15px; right: -15px; bottom: -15px; background: #F8DBEA; border: 3px solid #0B0B0C; }
+.join-emails a { border-bottom: 2px solid #E28AB4; }
+.navlink, .nav .mark { white-space: nowrap; }
+.nav .wrap { max-width: 1180px; }
+.wrap.wide { max-width: 1100px; }

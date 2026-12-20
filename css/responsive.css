@@ -1,0 +1,92 @@
+/* ARC #6014 - phone and tablet layout. Desktop is untouched by this file. */
+/* Everything here is inside media queries. At the design width and above,
+   none of it applies. On narrower screens columns stack and the menu wraps. */
+
+@media (max-width: 1100px) {
+  /* Projects: below the wide layout the pictures go back to their design sizes */
+  .amm { gap: 20px; }
+  .amm-frame { flex: 0 0 323px; }
+  .game { gap: 25px; padding: 18px 0; }
+  .game .txt { flex: 0 1 266px; }
+  .game .pic { flex: 0 0 365px; width: 365px; height: 253px; }
+  .nav { height: auto; min-height: 83px; padding: 8px 0; }
+  .nav .wrap { flex-wrap: wrap; row-gap: 2px; }
+  .nav .links { flex-wrap: wrap; }
+  .hero-tagline { font-size: 46px; }
+  .footer-row { justify-content: flex-start; }
+  .footer-links { flex-wrap: wrap; gap: 10px 18px; }
+  .sponsor-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
+
+@media (max-width: 760px) {
+  .nav img { height: 48px; }
+  .nav .mark { font-size: 22px; }
+  .nav .links { margin-left: 0; width: 100%; }
+  .navlink { padding: 8px 10px 8px 0; margin-right: 6px; }
+  .navlink::after { left: 0; right: 10px; bottom: 3px; }
+
+  .hero { height: 480px; }
+  .hero-copy { padding: 0 16px; }
+  .hero-tagline { font-size: 34px; }
+  .hero-sub { font-size: 14px; }
+  .footer { padding: 28px 16px 32px; }
+
+  /* side-by-side blocks become one column */
+  .m-stack { flex-direction: column; }
+  .m-stack > div { flex: none !important; width: 100%; }
+  .m-wrap { flex-wrap: wrap; }
+  .contact-grid { flex-direction: column; }
+  .contact-grid > div { width: 100%; }
+  .contact-main { min-height: 0; }
+
+  /* home */
+  .sponsor-band { flex-direction: column; align-items: flex-start; gap: 14px; }
+  .sponsor-band .label { font-size: 26px; }
+  .sponsor-band .divider { width: 56px; height: 3px; align-self: flex-start; }
+  .sponsor-grid { width: 100%; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .band.pink.mission-band { padding: 36px 0 40px; }
+  .mission-band .h1 { font-size: 26px; }
+  .mission-band .mission-lead { font-size: 15px; }
+  .mission-band .mission-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 20px; }
+  .mission-band .mcard img { height: 170px; }
+  .mission-band .mcard span { font-size: 16px; }
+
+  .roster-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .robots-band { padding: 28px 0 44px; }
+  .robots { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 12px; }
+  .robot-lg { grid-column: 1 / -1; }
+  .robot-xl .robot-pic img, .robot-lg .robot-pic img { aspect-ratio: 16 / 10; }
+  .robot-xl .robot-year { font-size: 52px; }
+  .robot-xl .robot-game { font-size: 13px; }
+  .robot-lg .robot-year { font-size: 36px; }
+  .grid2 { grid-template-columns: 1fr; }
+  .award-card img { width: 104px; height: 104px; }
+  .award-card b { font-size: 15px; }
+  .award-card p { font-size: 14px; }
+  .srow { flex-direction: column; align-items: flex-start; gap: 10px; padding: 16px 0; }
+  .slogo { flex: none; }
+
+  .apps { grid-template-columns: 1fr; }
+  .card3 { grid-template-columns: 1fr; }
+  .books-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .expect-grid { grid-template-columns: 1fr; }
+  .sub-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+  .amm { flex-direction: column; }
+  .amm-frame { flex: none; width: calc(100% - 28px); margin: 0 14px; min-height: 0; }
+  .game { flex-direction: column; align-items: flex-start; gap: 14px; }
+  .game .txt { flex: none; order: 1; }
+  .game .pic { flex: none; width: 100% !important; height: auto; aspect-ratio: 365 / 253; }
+  .game > div:not(.txt) { width: 100%; order: 2; }
+
+  .photo-frame img { height: 220px; }
+}
+
+@media (max-width: 460px) {
+  .hero-tagline { font-size: 28px; }
+  .roster-cols { grid-template-columns: 1fr; }
+  .sub-grid { grid-template-columns: 1fr; }
+  .mission-band .mcard img { height: 128px; }
+  .award-card img { width: 88px; height: 88px; }
+}
+
